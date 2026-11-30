@@ -1,6 +1,6 @@
 // File: https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/pac.txt
-// Entries: 94057
-// Updated: 2026-11-29 02:08:52 UTC
+// Entries: 94058
+// Updated: 2026-11-30 02:09:18 UTC
 // Website: https://www.groveld.com/sinkhole
 // Issues: https://github.com/groveld/sinkhole/issues
 
@@ -13167,6 +13167,7 @@ var BLOCKLIST = {
 "analytics.concorsicartoonito.it":null,
 "analytics.console.aws.a2z.com":null,
 "analytics.corusent.com":null,
+"analytics.csasecurityapp.com":null,
 "analytics.data.lloydsbankinggroup.com":null,
 "analytics.digi8.vn":null,
 "analytics.digital-metric.com":null,

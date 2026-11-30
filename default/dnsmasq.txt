@@ -1,6 +1,6 @@
 # File: https://raw.githubusercontent.com/groveld/sinkhole/lists/default/dnsmasq.txt
-# Entries: 94055
-# Updated: 2026-11-29 01:21:42 UTC
+# Entries: 94056
+# Updated: 2026-11-30 01:22:07 UTC
 # Website: https://www.groveld.com/sinkhole
 # Issues: https://github.com/groveld/sinkhole/issues
 
@@ -13166,6 +13166,7 @@ address=/analytics.codigo.se/0.0.0.0
 address=/analytics.concorsicartoonito.it/0.0.0.0
 address=/analytics.console.aws.a2z.com/0.0.0.0
 address=/analytics.corusent.com/0.0.0.0
+address=/analytics.csasecurityapp.com/0.0.0.0
 address=/analytics.data.lloydsbankinggroup.com/0.0.0.0
 address=/analytics.digi8.vn/0.0.0.0
 address=/analytics.digital-metric.com/0.0.0.0

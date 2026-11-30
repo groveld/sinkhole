@@ -1,6 +1,6 @@
 # File: https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/hosts.txt
-# Entries: 94057
-# Updated: 2026-11-29 02:08:52 UTC
+# Entries: 94058
+# Updated: 2026-11-30 02:09:18 UTC
 # Website: https://www.groveld.com/sinkhole
 # Issues: https://github.com/groveld/sinkhole/issues
 
@@ -13166,6 +13166,7 @@
 0.0.0.0 analytics.concorsicartoonito.it
 0.0.0.0 analytics.console.aws.a2z.com
 0.0.0.0 analytics.corusent.com
+0.0.0.0 analytics.csasecurityapp.com
 0.0.0.0 analytics.data.lloydsbankinggroup.com
 0.0.0.0 analytics.digi8.vn
 0.0.0.0 analytics.digital-metric.com

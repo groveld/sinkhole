@@ -1,6 +1,6 @@
 # File: https://raw.githubusercontent.com/groveld/sinkhole/lists/default/domains.txt
-# Entries: 94055
-# Updated: 2026-11-29 01:21:42 UTC
+# Entries: 94056
+# Updated: 2026-11-30 01:22:07 UTC
 # Website: https://www.groveld.com/sinkhole
 # Issues: https://github.com/groveld/sinkhole/issues
 
@@ -13166,6 +13166,7 @@ analytics.codigo.se
 analytics.concorsicartoonito.it
 analytics.console.aws.a2z.com
 analytics.corusent.com
+analytics.csasecurityapp.com
 analytics.data.lloydsbankinggroup.com
 analytics.digi8.vn
 analytics.digital-metric.com
