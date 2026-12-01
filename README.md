@@ -6,18 +6,18 @@
 
 |File|Entries|Size|Updated|Hash|
 |-|-|-|-|-|
-|[adblocker](https://raw.githubusercontent.com/groveld/sinkhole/lists/default/adblocker.txt)|94056|2.2M|2026-11-30 01:22:07 UTC|d3b3a59da1eedea65227c9dc10b999e1329413ba7df671658f84182eeaeb4c06|
-|[dnsmasq](https://raw.githubusercontent.com/groveld/sinkhole/lists/default/dnsmasq.txt)|94056|3.4M|2026-11-30 01:22:07 UTC|48a651f1d0f583c0cc9d18b3dd9d6d65e7c402bd02030b3ea3cc775c46f8e931|
-|[domains](https://raw.githubusercontent.com/groveld/sinkhole/lists/default/domains.txt)|94056|1.9M|2026-11-30 01:22:07 UTC|9f6f62c90f62f76f4354bb637dc3ca94db31280c01510fb75cab9e3ba26eee55|
-|[hosts](https://raw.githubusercontent.com/groveld/sinkhole/lists/default/hosts.txt)|94056|2.6M|2026-11-30 01:22:07 UTC|9a4990432d46f2e20c1b3c6ac54b3e8662386f514a2ac1dcc942dc325661266d|
-|[pac](https://raw.githubusercontent.com/groveld/sinkhole/lists/default/pac.txt)|94056|2.6M|2026-11-30 01:22:07 UTC|5d67fe64c29b3187d53dfad13771fd1d400c81cace83d29ed0d696bfbfdad268|
+|[adblocker](https://raw.githubusercontent.com/groveld/sinkhole/lists/default/adblocker.txt)|92975|2.1M|2026-12-01 01:32:26 UTC|d5c99685d189e1384a19f5c1e72a20735f872f6baccd6b21faeaa53e39e27d3f|
+|[dnsmasq](https://raw.githubusercontent.com/groveld/sinkhole/lists/default/dnsmasq.txt)|92975|3.4M|2026-12-01 01:32:26 UTC|ce16734b7c5936a1bc9606a2fca6ad52bec3cca1be19395a146b716f90dd9c99|
+|[domains](https://raw.githubusercontent.com/groveld/sinkhole/lists/default/domains.txt)|92975|1.9M|2026-12-01 01:32:26 UTC|c235dcd7bde4bd006f8b728d6a38f529f0568647cfc3345a8dab1e4577eaba43|
+|[hosts](https://raw.githubusercontent.com/groveld/sinkhole/lists/default/hosts.txt)|92975|2.6M|2026-12-01 01:32:26 UTC|a648c8300c7729d29188e09c7f4e02bdf695828275175b873b6655e0b4debb17|
+|[pac](https://raw.githubusercontent.com/groveld/sinkhole/lists/default/pac.txt)|92975|2.6M|2026-12-01 01:32:26 UTC|80ba1bebc91760af555de78a8bf8491a2262081d2bafa534c80220b3ddd1569e|
 
 ### groveld
 
 |File|Entries|Size|Updated|Hash|
 |-|-|-|-|-|
-|[adblocker](https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/adblocker.txt)|94058|2.2M|2026-11-30 02:09:18 UTC|8cb752e68579e979f6acf1f93b2743e0a4093354e4098f33b88d2cabaddfb34f|
-|[dnsmasq](https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/dnsmasq.txt)|94058|3.4M|2026-11-30 02:09:18 UTC|210b1b83e3ad16da9dc06a5deb55d160ac7295644a888c3a44c8286bf12357ec|
-|[domains](https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/domains.txt)|94058|1.9M|2026-11-30 02:09:18 UTC|f5213e185d96c05adc97f31442b55753a6df62ef7be43e3391ca5bb1ab754c28|
-|[hosts](https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/hosts.txt)|94058|2.6M|2026-11-30 02:09:18 UTC|842b4e4ca6da331289cbc537e1753cc3749868565d4a664c22882796f4da5fb3|
-|[pac](https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/pac.txt)|94058|2.6M|2026-11-30 02:09:18 UTC|a54c4eaf6d8042fab874967970e1ac8d978d64066450c10d54074f2c190bceac|
+|[adblocker](https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/adblocker.txt)|92978|2.1M|2026-12-01 02:19:36 UTC|acae4fc7618022e54b3a64b6b7ead6a755f576c27f26bf7ca914dc588164a0ab|
+|[dnsmasq](https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/dnsmasq.txt)|92978|3.4M|2026-12-01 02:19:36 UTC|21ad410ba3897aa3032b9d09d830460319dd27fb673472f4da65ff04fba0cc70|
+|[domains](https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/domains.txt)|92978|1.9M|2026-12-01 02:19:36 UTC|d697ce2180f7dc6af9979cc4320a146b1f0c9de05e7c542ec57f0d5b3fa96705|
+|[hosts](https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/hosts.txt)|92978|2.6M|2026-12-01 02:19:36 UTC|abf9d9d006c1cc1d6d2da86266d3fdb0ec344c76fab313d1c7f928fe89f8a172|
+|[pac](https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/pac.txt)|92978|2.6M|2026-12-01 02:19:36 UTC|7a4db9550a6b24999e389055ea94eb234fb82fe6d216510ad3a3f28e035af881|
