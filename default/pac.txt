@@ -1,6 +1,6 @@
 // File: https://raw.githubusercontent.com/groveld/sinkhole/lists/default/pac.txt
-// Entries: 92975
-// Updated: 2026-12-01 01:32:26 UTC
+// Entries: 92979
+// Updated: 2026-12-02 01:26:46 UTC
 // Website: https://www.groveld.com/sinkhole
 // Issues: https://github.com/groveld/sinkhole/issues
 
@@ -11389,6 +11389,7 @@ var BLOCKLIST = {
 "agstracker.com":null,
 "agt.distinctrobin.com":null,
 "agt.net":null,
+"agt.p.360.cn":null,
 "agtegarantning.com":null,
 "aguilacapitorio.store":null,
 "agwebshots.112.2o7.net":null,
@@ -11397,6 +11398,7 @@ var BLOCKLIST = {
 "ah-ha.com":null,
 "ah-me.com":null,
 "ah-v1.presage.io":null,
+"ahacdn.me":null,
 "ahalogy.com":null,
 "ahamembership.com":null,
 "ahasex.de":null,
@@ -45472,6 +45474,7 @@ var BLOCKLIST = {
 "oralse.cx":null,
 "orange-bay-078752103.5.azurestaticapps.net":null,
 "orange-cherry-96f5.baileegust989s4j2-058.workers.dev":null,
+"orange-dragonfly.staticdomains.app":null,
 "orange-finansow-polska.net":null,
 "orange-updates.com":null,
 "orange.npix.net":null,
@@ -53748,6 +53751,7 @@ var BLOCKLIST = {
 "serwisy.gremimedia.pl":null,
 "serylko.shop":null,
 "seseguli.top":null,
+"session-replay.browser-intake-datadoghq.com":null,
 "session.bugsnag.kindle.amazon.dev":null,
 "sessionapi.veinteractive.com":null,
 "sessionapihk.veinteractive.com":null,

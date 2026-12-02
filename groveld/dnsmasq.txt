@@ -1,6 +1,6 @@
 # File: https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/dnsmasq.txt
-# Entries: 92978
-# Updated: 2026-12-01 02:19:36 UTC
+# Entries: 92981
+# Updated: 2026-12-02 02:13:56 UTC
 # Website: https://www.groveld.com/sinkhole
 # Issues: https://github.com/groveld/sinkhole/issues
 
@@ -11388,6 +11388,7 @@ address=/agroturist.com.pl/0.0.0.0
 address=/agstracker.com/0.0.0.0
 address=/agt.distinctrobin.com/0.0.0.0
 address=/agt.net/0.0.0.0
+address=/agt.p.360.cn/0.0.0.0
 address=/agtegarantning.com/0.0.0.0
 address=/aguilacapitorio.store/0.0.0.0
 address=/agwebshots.112.2o7.net/0.0.0.0
@@ -11396,6 +11397,7 @@ address=/ah-gb.marketgid.com/0.0.0.0
 address=/ah-ha.com/0.0.0.0
 address=/ah-me.com/0.0.0.0
 address=/ah-v1.presage.io/0.0.0.0
+address=/ahacdn.me/0.0.0.0
 address=/ahalogy.com/0.0.0.0
 address=/ahamembership.com/0.0.0.0
 address=/ahasex.de/0.0.0.0
@@ -53749,6 +53751,7 @@ address=/serwislaptopowwarszawa.com.pl/0.0.0.0
 address=/serwisy.gremimedia.pl/0.0.0.0
 address=/serylko.shop/0.0.0.0
 address=/seseguli.top/0.0.0.0
+address=/session-replay.browser-intake-datadoghq.com/0.0.0.0
 address=/session.bugsnag.kindle.amazon.dev/0.0.0.0
 address=/sessionapi.veinteractive.com/0.0.0.0
 address=/sessionapihk.veinteractive.com/0.0.0.0

@@ -1,6 +1,6 @@
 # File: https://raw.githubusercontent.com/groveld/sinkhole/lists/default/hosts.txt
-# Entries: 92975
-# Updated: 2026-12-01 01:32:26 UTC
+# Entries: 92979
+# Updated: 2026-12-02 01:26:46 UTC
 # Website: https://www.groveld.com/sinkhole
 # Issues: https://github.com/groveld/sinkhole/issues
 
@@ -11388,6 +11388,7 @@
 0.0.0.0 agstracker.com
 0.0.0.0 agt.distinctrobin.com
 0.0.0.0 agt.net
+0.0.0.0 agt.p.360.cn
 0.0.0.0 agtegarantning.com
 0.0.0.0 aguilacapitorio.store
 0.0.0.0 agwebshots.112.2o7.net
@@ -11396,6 +11397,7 @@
 0.0.0.0 ah-ha.com
 0.0.0.0 ah-me.com
 0.0.0.0 ah-v1.presage.io
+0.0.0.0 ahacdn.me
 0.0.0.0 ahalogy.com
 0.0.0.0 ahamembership.com
 0.0.0.0 ahasex.de
@@ -45471,6 +45473,7 @@
 0.0.0.0 oralse.cx
 0.0.0.0 orange-bay-078752103.5.azurestaticapps.net
 0.0.0.0 orange-cherry-96f5.baileegust989s4j2-058.workers.dev
+0.0.0.0 orange-dragonfly.staticdomains.app
 0.0.0.0 orange-finansow-polska.net
 0.0.0.0 orange-updates.com
 0.0.0.0 orange.npix.net
@@ -53747,6 +53750,7 @@
 0.0.0.0 serwisy.gremimedia.pl
 0.0.0.0 serylko.shop
 0.0.0.0 seseguli.top
+0.0.0.0 session-replay.browser-intake-datadoghq.com
 0.0.0.0 session.bugsnag.kindle.amazon.dev
 0.0.0.0 sessionapi.veinteractive.com
 0.0.0.0 sessionapihk.veinteractive.com

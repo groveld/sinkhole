@@ -1,6 +1,6 @@
 ! File: https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/adblocker.txt
-! Entries: 92978
-! Updated: 2026-12-01 02:19:36 UTC
+! Entries: 92981
+! Updated: 2026-12-02 02:13:56 UTC
 ! Website: https://www.groveld.com/sinkhole
 ! Issues: https://github.com/groveld/sinkhole/issues
 
@@ -11388,6 +11388,7 @@
 ||agstracker.com^
 ||agt.distinctrobin.com^
 ||agt.net^
+||agt.p.360.cn^
 ||agtegarantning.com^
 ||aguilacapitorio.store^
 ||agwebshots.112.2o7.net^
@@ -11396,6 +11397,7 @@
 ||ah-ha.com^
 ||ah-me.com^
 ||ah-v1.presage.io^
+||ahacdn.me^
 ||ahalogy.com^
 ||ahamembership.com^
 ||ahasex.de^
@@ -53749,6 +53751,7 @@
 ||serwisy.gremimedia.pl^
 ||serylko.shop^
 ||seseguli.top^
+||session-replay.browser-intake-datadoghq.com^
 ||session.bugsnag.kindle.amazon.dev^
 ||sessionapi.veinteractive.com^
 ||sessionapihk.veinteractive.com^
