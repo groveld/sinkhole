@@ -1,6 +1,6 @@
 # File: https://raw.githubusercontent.com/groveld/sinkhole/lists/default/dnsmasq.txt
-# Entries: 92979
-# Updated: 2026-12-02 01:26:46 UTC
+# Entries: 92982
+# Updated: 2026-12-03 01:29:10 UTC
 # Website: https://www.groveld.com/sinkhole
 # Issues: https://github.com/groveld/sinkhole/issues
 
@@ -32031,6 +32031,7 @@ address=/graincanvas.digital/0.0.0.0
 address=/grainsocket.com/0.0.0.0
 address=/graizoah.com/0.0.0.0
 address=/gralvio.com/0.0.0.0
+address=/grammarbaby.com/0.0.0.0
 address=/grand-prix.cityads.com/0.0.0.0
 address=/grandcapital.net/0.0.0.0
 address=/grandeweddings.com/0.0.0.0
@@ -45667,6 +45668,7 @@ address=/otherprofit.com/0.0.0.0
 address=/otheve.beacon.qq.com/0.0.0.0
 address=/othys.shop/0.0.0.0
 address=/oticon.netminers.dk/0.0.0.0
+address=/otidapi.com/0.0.0.0
 address=/otletdivak.hu/0.0.0.0
 address=/otpercpiheno.blogspot.com/0.0.0.0
 address=/otpercpiheno.hu/0.0.0.0
@@ -61603,6 +61605,7 @@ address=/unifai.com.br/0.0.0.0
 address=/unified.adsafeprotected.com/0.0.0.0
 address=/unifiedbidding.ad.smaato.net/0.0.0.0
 address=/unifomushop.com/0.0.0.0
+address=/unifybots.com/0.0.0.0
 address=/unigetui.com/0.0.0.0
 address=/unigetuisoftware.com/0.0.0.0
 address=/uniguide.fr/0.0.0.0
