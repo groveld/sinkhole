@@ -1,6 +1,6 @@
 // File: https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/pac.txt
-// Entries: 92975
-// Updated: 2026-12-03 02:16:20 UTC
+// Entries: 92977
+// Updated: 2026-12-04 02:22:59 UTC
 // Website: https://www.groveld.com/sinkhole
 // Issues: https://github.com/groveld/sinkhole/issues
 
@@ -11470,7 +11470,6 @@ var BLOCKLIST = {
 "ah-ha.com":null,
 "ah-me.com":null,
 "ah-v1.presage.io":null,
-"ahacdn.me":null,
 "ahalogy.com":null,
 "ahamembership.com":null,
 "ahasex.de":null,
@@ -57612,6 +57611,7 @@ var BLOCKLIST = {
 "synchroscript.deliveryengine.adswizz.com":null,
 "syncingprocess.com":null,
 "syncroomwithgustly.com":null,
+"synctrack.io":null,
 "syndicated.mondominishows.com":null,
 "syndication-evo.exoclick.com":null,
 "syndication.adlinknetwork.vn":null,
@@ -59825,6 +59825,7 @@ var BLOCKLIST = {
 "tracker.marinsm.com":null,
 "tracker.mattel.com":null,
 "tracker.mca-analytics.com":null,
+"tracker.metricool.com":null,
 "tracker.mmdlv.it":null,
 "tracker.mozo.com.au":null,
 "tracker.nbcuas.com":null,
@@ -59912,6 +59913,7 @@ var BLOCKLIST = {
 "tracking.dtiserv2.com":null,
 "tracking.eclick.vn":null,
 "tracking.edvisors.com":null,
+"tracking.effinity.fr":null,
 "tracking.engagedigitalmedia.com":null,
 "tracking.epicgames.com":null,
 "tracking.ero-advertising.com":null,
