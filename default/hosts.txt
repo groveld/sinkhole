@@ -1,6 +1,6 @@
 # File: https://raw.githubusercontent.com/groveld/sinkhole/lists/default/hosts.txt
-# Entries: 92975
-# Updated: 2026-12-05 01:17:42 UTC
+# Entries: 92977
+# Updated: 2026-12-06 01:20:30 UTC
 # Website: https://www.groveld.com/sinkhole
 # Issues: https://github.com/groveld/sinkhole/issues
 
@@ -302,6 +302,7 @@
 0.0.0.0 0stats.com
 0.0.0.0 0xsearch.com
 0.0.0.0 1-0-001.s3.eu-north-1.amazonaws.com
+0.0.0.0 1-1ads.com
 0.0.0.0 1-2-free.com
 0.0.0.0 1-2fly-befragung.de
 0.0.0.0 1-bmo-client-login.com
@@ -52132,6 +52133,7 @@
 0.0.0.0 s.mopub.com
 0.0.0.0 s.net-public.com
 0.0.0.0 s.ntv.io
+0.0.0.0 s.onlinharshmadia.com
 0.0.0.0 s.optnx.com
 0.0.0.0 s.oroll.com
 0.0.0.0 s.pagoda56.com

@@ -1,6 +1,6 @@
 ! File: https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/adblocker.txt
-! Entries: 92977
-! Updated: 2026-12-05 02:04:52 UTC
+! Entries: 92979
+! Updated: 2026-12-06 02:07:41 UTC
 ! Website: https://www.groveld.com/sinkhole
 ! Issues: https://github.com/groveld/sinkhole/issues
 
@@ -302,6 +302,7 @@
 ||0stats.com^
 ||0xsearch.com^
 ||1-0-001.s3.eu-north-1.amazonaws.com^
+||1-1ads.com^
 ||1-2-free.com^
 ||1-2fly-befragung.de^
 ||1-bmo-client-login.com^
@@ -52133,6 +52134,7 @@
 ||s.mopub.com^
 ||s.net-public.com^
 ||s.ntv.io^
+||s.onlinharshmadia.com^
 ||s.optnx.com^
 ||s.oroll.com^
 ||s.pagoda56.com^

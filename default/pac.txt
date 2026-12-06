@@ -1,6 +1,6 @@
 // File: https://raw.githubusercontent.com/groveld/sinkhole/lists/default/pac.txt
-// Entries: 92975
-// Updated: 2026-12-05 01:17:42 UTC
+// Entries: 92977
+// Updated: 2026-12-06 01:20:30 UTC
 // Website: https://www.groveld.com/sinkhole
 // Issues: https://github.com/groveld/sinkhole/issues
 
@@ -303,6 +303,7 @@ var BLOCKLIST = {
 "0stats.com":null,
 "0xsearch.com":null,
 "1-0-001.s3.eu-north-1.amazonaws.com":null,
+"1-1ads.com":null,
 "1-2-free.com":null,
 "1-2fly-befragung.de":null,
 "1-bmo-client-login.com":null,
@@ -52133,6 +52134,7 @@ var BLOCKLIST = {
 "s.mopub.com":null,
 "s.net-public.com":null,
 "s.ntv.io":null,
+"s.onlinharshmadia.com":null,
 "s.optnx.com":null,
 "s.oroll.com":null,
 "s.pagoda56.com":null,
