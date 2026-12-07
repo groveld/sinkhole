@@ -1,6 +1,6 @@
 # File: https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/dnsmasq.txt
-# Entries: 92979
-# Updated: 2026-12-06 02:07:41 UTC
+# Entries: 92980
+# Updated: 2026-12-07 02:07:37 UTC
 # Website: https://www.groveld.com/sinkhole
 # Issues: https://github.com/groveld/sinkhole/issues
 
@@ -2461,6 +2461,7 @@ address=/a.fox.com/0.0.0.0
 address=/a.foxreality.com/0.0.0.0
 address=/a.fuel.tv/0.0.0.0
 address=/a.gaytube.com/0.0.0.0
+address=/a.gdfsnt.com/0.0.0.0
 address=/a.giantrealm.com/0.0.0.0
 address=/a.global.msads.net/0.0.0.0
 address=/a.goember.com/0.0.0.0
