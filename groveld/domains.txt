@@ -1,6 +1,6 @@
 # File: https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/domains.txt
-# Entries: 100054
-# Updated: 2026-12-10 02:08:50 UTC
+# Entries: 100055
+# Updated: 2026-12-11 02:08:46 UTC
 # Website: https://www.groveld.com/sinkhole
 # Issues: https://github.com/groveld/sinkhole/issues
 
@@ -30565,6 +30565,7 @@ fastcounter.linkexchange.net
 fastcounter.linkexchange.nl
 fastdownload10.com
 fasterfiles.net
+fastertrain.com
 fastfixing.tech
 fastfuturetechdev.buzz
 fastg8.pool.iponweb.net
