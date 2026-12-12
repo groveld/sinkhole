@@ -1,6 +1,6 @@
 // File: https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/pac.txt
-// Entries: 100055
-// Updated: 2026-12-11 02:08:46 UTC
+// Entries: 100058
+// Updated: 2026-12-12 02:08:59 UTC
 // Website: https://www.groveld.com/sinkhole
 // Issues: https://github.com/groveld/sinkhole/issues
 
@@ -13618,6 +13618,7 @@ var BLOCKLIST = {
 "analytics.explus.vn":null,
 "analytics.ext.go-tellm.com":null,
 "analytics.fairfax.com.au":null,
+"analytics.falais.com":null,
 "analytics.ff.avast.com":null,
 "analytics.findwhat.com":null,
 "analytics.firstcitizens.com":null,
@@ -42919,6 +42920,7 @@ var BLOCKLIST = {
 "millennialmedia.com":null,
 "millennium.login-in.my":null,
 "millerbrewingcompany.122.2o7.net":null,
+"millida.net/":null,
 "millionaireconsulting.com":null,
 "milosc.co":null,
 "milosnaprzystan.pl":null,
@@ -43480,6 +43482,7 @@ var BLOCKLIST = {
 "moonbootpolska.com":null,
 "moonbootpolskapl.com":null,
 "moonliteconstruction.com":null,
+"moonwager.com":null,
 "mopiez.com":null,
 "mopik.pl":null,
 "mopub-imp.aarki.net":null,

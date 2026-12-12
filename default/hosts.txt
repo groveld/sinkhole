@@ -1,6 +1,6 @@
 # File: https://raw.githubusercontent.com/groveld/sinkhole/lists/default/hosts.txt
-# Entries: 100053
-# Updated: 2026-12-11 01:21:36 UTC
+# Entries: 100056
+# Updated: 2026-12-12 01:21:49 UTC
 # Website: https://www.groveld.com/sinkhole
 # Issues: https://github.com/groveld/sinkhole/issues
 
@@ -13617,6 +13617,7 @@
 0.0.0.0 analytics.explus.vn
 0.0.0.0 analytics.ext.go-tellm.com
 0.0.0.0 analytics.fairfax.com.au
+0.0.0.0 analytics.falais.com
 0.0.0.0 analytics.ff.avast.com
 0.0.0.0 analytics.findwhat.com
 0.0.0.0 analytics.firstcitizens.com
@@ -42917,6 +42918,7 @@
 0.0.0.0 millennialmedia.com
 0.0.0.0 millennium.login-in.my
 0.0.0.0 millerbrewingcompany.122.2o7.net
+0.0.0.0 millida.net/
 0.0.0.0 millionaireconsulting.com
 0.0.0.0 milosc.co
 0.0.0.0 milosnaprzystan.pl
@@ -43478,6 +43480,7 @@
 0.0.0.0 moonbootpolska.com
 0.0.0.0 moonbootpolskapl.com
 0.0.0.0 moonliteconstruction.com
+0.0.0.0 moonwager.com
 0.0.0.0 mopiez.com
 0.0.0.0 mopik.pl
 0.0.0.0 mopub-imp.aarki.net

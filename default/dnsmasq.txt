@@ -1,6 +1,6 @@
 # File: https://raw.githubusercontent.com/groveld/sinkhole/lists/default/dnsmasq.txt
-# Entries: 100053
-# Updated: 2026-12-11 01:21:36 UTC
+# Entries: 100056
+# Updated: 2026-12-12 01:21:49 UTC
 # Website: https://www.groveld.com/sinkhole
 # Issues: https://github.com/groveld/sinkhole/issues
 
@@ -13617,6 +13617,7 @@ address=/analytics.ewz.ch/0.0.0.0
 address=/analytics.explus.vn/0.0.0.0
 address=/analytics.ext.go-tellm.com/0.0.0.0
 address=/analytics.fairfax.com.au/0.0.0.0
+address=/analytics.falais.com/0.0.0.0
 address=/analytics.ff.avast.com/0.0.0.0
 address=/analytics.findwhat.com/0.0.0.0
 address=/analytics.firstcitizens.com/0.0.0.0
@@ -42917,6 +42918,7 @@ address=/millajovovich.sexybabesx.com/0.0.0.0
 address=/millennialmedia.com/0.0.0.0
 address=/millennium.login-in.my/0.0.0.0
 address=/millerbrewingcompany.122.2o7.net/0.0.0.0
+address=/millida.net//0.0.0.0
 address=/millionaireconsulting.com/0.0.0.0
 address=/milosc.co/0.0.0.0
 address=/milosnaprzystan.pl/0.0.0.0
@@ -43478,6 +43480,7 @@ address=/moolahmedia.com/0.0.0.0
 address=/moonbootpolska.com/0.0.0.0
 address=/moonbootpolskapl.com/0.0.0.0
 address=/moonliteconstruction.com/0.0.0.0
+address=/moonwager.com/0.0.0.0
 address=/mopiez.com/0.0.0.0
 address=/mopik.pl/0.0.0.0
 address=/mopub-imp.aarki.net/0.0.0.0

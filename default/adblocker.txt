@@ -1,6 +1,6 @@
 ! File: https://raw.githubusercontent.com/groveld/sinkhole/lists/default/adblocker.txt
-! Entries: 100053
-! Updated: 2026-12-11 01:21:36 UTC
+! Entries: 100056
+! Updated: 2026-12-12 01:21:49 UTC
 ! Website: https://www.groveld.com/sinkhole
 ! Issues: https://github.com/groveld/sinkhole/issues
 
@@ -13617,6 +13617,7 @@
 ||analytics.explus.vn^
 ||analytics.ext.go-tellm.com^
 ||analytics.fairfax.com.au^
+||analytics.falais.com^
 ||analytics.ff.avast.com^
 ||analytics.findwhat.com^
 ||analytics.firstcitizens.com^
@@ -42917,6 +42918,7 @@
 ||millennialmedia.com^
 ||millennium.login-in.my^
 ||millerbrewingcompany.122.2o7.net^
+||millida.net/^
 ||millionaireconsulting.com^
 ||milosc.co^
 ||milosnaprzystan.pl^
@@ -43478,6 +43480,7 @@
 ||moonbootpolska.com^
 ||moonbootpolskapl.com^
 ||moonliteconstruction.com^
+||moonwager.com^
 ||mopiez.com^
 ||mopik.pl^
 ||mopub-imp.aarki.net^
