@@ -1,6 +1,6 @@
 # File: https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/hosts.txt
-# Entries: 103140
-# Updated: 2026-12-14 02:13:36 UTC
+# Entries: 103141
+# Updated: 2026-12-15 02:10:09 UTC
 # Website: https://www.groveld.com/sinkhole
 # Issues: https://github.com/groveld/sinkhole/issues
 
@@ -59390,6 +59390,7 @@
 0.0.0.0 socom.es
 0.0.0.0 socotelura-ro.net
 0.0.0.0 socpixel.bidsystem.com
+0.0.0.0 socrepes.shop
 0.0.0.0 soczyste-milfy.com
 0.0.0.0 soczystemilfy.com
 0.0.0.0 sodta.com

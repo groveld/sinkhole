@@ -1,6 +1,6 @@
 ! File: https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/adblocker.txt
-! Entries: 103140
-! Updated: 2026-12-14 02:13:36 UTC
+! Entries: 103141
+! Updated: 2026-12-15 02:10:09 UTC
 ! Website: https://www.groveld.com/sinkhole
 ! Issues: https://github.com/groveld/sinkhole/issues
 
@@ -59390,6 +59390,7 @@
 ||socom.es^
 ||socotelura-ro.net^
 ||socpixel.bidsystem.com^
+||socrepes.shop^
 ||soczyste-milfy.com^
 ||soczystemilfy.com^
 ||sodta.com^

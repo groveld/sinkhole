@@ -1,6 +1,6 @@
 // File: https://raw.githubusercontent.com/groveld/sinkhole/lists/default/pac.txt
-// Entries: 103138
-// Updated: 2026-12-14 01:26:22 UTC
+// Entries: 103139
+// Updated: 2026-12-15 01:22:58 UTC
 // Website: https://www.groveld.com/sinkhole
 // Issues: https://github.com/groveld/sinkhole/issues
 
@@ -59390,6 +59390,7 @@ var BLOCKLIST = {
 "socom.es":null,
 "socotelura-ro.net":null,
 "socpixel.bidsystem.com":null,
+"socrepes.shop":null,
 "soczyste-milfy.com":null,
 "soczystemilfy.com":null,
 "sodta.com":null,
