@@ -1,6 +1,6 @@
 # File: https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/domains.txt
-# Entries: 103141
-# Updated: 2026-12-17 02:00:53 UTC
+# Entries: 103144
+# Updated: 2026-12-18 02:02:08 UTC
 # Website: https://www.groveld.com/sinkhole
 # Issues: https://github.com/groveld/sinkhole/issues
 
@@ -9979,6 +9979,7 @@ adserving.muppetism.com
 adserving.speedshiftmedia.com
 adserving.unibet.com
 adserving03.epi.es
+adservingfactory.com
 adservingfront.com
 adservinginternational.com
 adservingvpc-1239633584.eu-west-1.elb.amazonaws.com
@@ -30519,6 +30520,7 @@ events-collector-api.viacom.tech
 events-collector.spot.im
 events-eu.freshsuccess.com
 events-stream-svc.usw2.cordial.com
+events-temp.artlist.io
 events-us-east-1.ipredictive.com
 events-us-west-2.ipredictive.com
 events-us.freshsuccess.com
@@ -65937,6 +65939,7 @@ tvrzsfb.cfd
 tvrzsfd.cfd
 tvrzsfd.sbs
 tvrzsfo.sbs
+tvscipixel.com
 tvseriesfinale.us.intellitxt.com
 tvshowslist.com
 tvshowsnow.tvmax.hop.clickbank.net

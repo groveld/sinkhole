@@ -1,6 +1,6 @@
 // File: https://raw.githubusercontent.com/groveld/sinkhole/lists/default/pac.txt
-// Entries: 103139
-// Updated: 2026-12-17 01:13:43 UTC
+// Entries: 103142
+// Updated: 2026-12-18 01:14:57 UTC
 // Website: https://www.groveld.com/sinkhole
 // Issues: https://github.com/groveld/sinkhole/issues
 
@@ -9980,6 +9980,7 @@ var BLOCKLIST = {
 "adserving.speedshiftmedia.com":null,
 "adserving.unibet.com":null,
 "adserving03.epi.es":null,
+"adservingfactory.com":null,
 "adservingfront.com":null,
 "adservinginternational.com":null,
 "adservingvpc-1239633584.eu-west-1.elb.amazonaws.com":null,
@@ -30520,6 +30521,7 @@ var BLOCKLIST = {
 "events-collector.spot.im":null,
 "events-eu.freshsuccess.com":null,
 "events-stream-svc.usw2.cordial.com":null,
+"events-temp.artlist.io":null,
 "events-us-east-1.ipredictive.com":null,
 "events-us-west-2.ipredictive.com":null,
 "events-us.freshsuccess.com":null,
@@ -65937,6 +65939,7 @@ var BLOCKLIST = {
 "tvrzsfd.cfd":null,
 "tvrzsfd.sbs":null,
 "tvrzsfo.sbs":null,
+"tvscipixel.com":null,
 "tvseriesfinale.us.intellitxt.com":null,
 "tvshowslist.com":null,
 "tvshowsnow.tvmax.hop.clickbank.net":null,
