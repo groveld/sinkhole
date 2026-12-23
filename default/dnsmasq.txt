@@ -1,6 +1,6 @@
 # File: https://raw.githubusercontent.com/groveld/sinkhole/lists/default/dnsmasq.txt
 # Entries: 104364
-# Updated: 2026-12-22 01:14:33 UTC
+# Updated: 2026-12-23 01:14:13 UTC
 # Website: https://www.groveld.com/sinkhole
 # Issues: https://github.com/groveld/sinkhole/issues
 
@@ -44201,7 +44201,7 @@ address=/milkfountain.com/0.0.0.0
 address=/millajovovich.sexybabesx.com/0.0.0.0
 address=/millennialmedia.com/0.0.0.0
 address=/millerbrewingcompany.122.2o7.net/0.0.0.0
-address=/millida.net//0.0.0.0
+address=/millida.net/0.0.0.0
 address=/millionaireconsulting.com/0.0.0.0
 address=/milliteknolojiyatirimlari.com/0.0.0.0
 address=/milliteknolojiyatrmlarofficial.pro/0.0.0.0
