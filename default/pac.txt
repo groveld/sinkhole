@@ -1,6 +1,6 @@
 // File: https://raw.githubusercontent.com/groveld/sinkhole/lists/default/pac.txt
-// Entries: 104364
-// Updated: 2026-12-25 01:14:41 UTC
+// Entries: 104367
+// Updated: 2026-12-26 01:14:35 UTC
 // Website: https://www.groveld.com/sinkhole
 // Issues: https://github.com/groveld/sinkhole/issues
 
@@ -18315,6 +18315,7 @@ var BLOCKLIST = {
 "bluelithium.com":null,
 "bluemongoose.com":null,
 "bluemountain1.com":null,
+"bluenest.net":null,
 "bluepartner.fr":null,
 "bluepeak-app.digital":null,
 "blueq-app.pro":null,
@@ -58556,6 +58557,7 @@ var BLOCKLIST = {
 "shownewsdaily.com":null,
 "showsplash.com":null,
 "showup-tv.com.pl":null,
+"shredform.com":null,
 "shrek.6.cn":null,
 "shrillspoon.com":null,
 "shrimpsqueezed.com":null,
@@ -70643,6 +70645,7 @@ var BLOCKLIST = {
 "wikia-ads.wikia.com":null,
 "wikidevs.com":null,
 "wikiforosh.ir":null,
+"wikiquotations.com":null,
 "wild-assetfort.online":null,
 "wild-assetfort.org":null,
 "wild-sun-d8dd.deberawilder558787gwfe2jju.workers.dev":null,

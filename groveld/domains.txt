@@ -1,6 +1,6 @@
 # File: https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/domains.txt
-# Entries: 104366
-# Updated: 2026-12-25 02:01:51 UTC
+# Entries: 104369
+# Updated: 2026-12-26 02:01:45 UTC
 # Website: https://www.groveld.com/sinkhole
 # Issues: https://github.com/groveld/sinkhole/issues
 
@@ -18314,6 +18314,7 @@ bluekai.com.edgekey.net
 bluelithium.com
 bluemongoose.com
 bluemountain1.com
+bluenest.net
 bluepartner.fr
 bluepeak-app.digital
 blueq-app.pro
@@ -58556,6 +58557,7 @@ showmeflix.com
 shownewsdaily.com
 showsplash.com
 showup-tv.com.pl
+shredform.com
 shrek.6.cn
 shrillspoon.com
 shrimpsqueezed.com
@@ -70643,6 +70645,7 @@ wiki.pinion.gg
 wikia-ads.wikia.com
 wikidevs.com
 wikiforosh.ir
+wikiquotations.com
 wild-assetfort.online
 wild-assetfort.org
 wild-sun-d8dd.deberawilder558787gwfe2jju.workers.dev
