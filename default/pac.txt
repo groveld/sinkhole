@@ -1,6 +1,6 @@
 // File: https://raw.githubusercontent.com/groveld/sinkhole/lists/default/pac.txt
-// Entries: 97915
-// Updated: 2026-12-29 01:19:23 UTC
+// Entries: 97916
+// Updated: 2026-12-30 01:14:48 UTC
 // Website: https://www.groveld.com/sinkhole
 // Issues: https://github.com/groveld/sinkhole/issues
 
@@ -56105,6 +56105,7 @@ var BLOCKLIST = {
 "silkafterdark.vip":null,
 "silkymood.com":null,
 "sillagevalsonde.net":null,
+"sillyconfusion.com":null,
 "sillyscrew.com":null,
 "silnainvestmin.digital":null,
 "silny-fondex.online":null,
