@@ -1,6 +1,6 @@
 # File: https://raw.githubusercontent.com/groveld/sinkhole/lists/groveld/dnsmasq.txt
-# Entries: 98286
-# Updated: 2027-01-01 02:05:53 UTC
+# Entries: 98287
+# Updated: 2027-01-02 02:00:27 UTC
 # Website: https://www.groveld.com/sinkhole
 # Issues: https://github.com/groveld/sinkhole/issues
 
@@ -26322,6 +26322,7 @@ address=/discord-app.net/0.0.0.0
 address=/discount-eur.com/0.0.0.0
 address=/discountads.net/0.0.0.0
 address=/discountclick.com/0.0.0.0
+address=/discover-tech.io/0.0.0.0
 address=/discoverb.digital/0.0.0.0
 address=/discovercard.112.2o7.net/0.0.0.0
 address=/discoverdemo.com/0.0.0.0
